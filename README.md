@@ -1,8 +1,8 @@
-# SIMBert-GM
+# MV2-DA
 
 ## Overview
 
-SIMBert-GM is a two-stage framework for learning semantic similarity between green product descriptions and product names. The framework consists of:
+MV2-DA is a two-stage framework for learning semantic similarity between green product descriptions and product names. The framework consists of:
 
 1. **Unsupervised Pre-training**: Contrastive learning using SimCSE to learn generic sentence embeddings
 2. **Supervised Fine-tuning**: Fine-tuning on labeled similarity data using Sentence-BERT architecture
@@ -12,7 +12,7 @@ This approach is particularly effective for domain-specific similarity tasks whe
 ## Project Structure
 
 ```
-SIMBert-GM/
+MV2-DA/
 ├── config/               # Configuration files directory
 │   └── config.py        # Global configuration parameters
 ├── data/                # Data directory
@@ -53,7 +53,7 @@ Note: You first need to download it from HuggingFace into the pretrained_model f
 ### 3. Run the Training Pipeline
 
 ```bash
-cd SIMBert-GM
+cd MV2-DA
 
 # Step 1: Unsupervised pre-training
 python unsup_train.py
